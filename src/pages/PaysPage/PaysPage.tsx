@@ -3,8 +3,8 @@ import { PageMetadata } from "../../components/PageMetaData/PageMetaData";
 import { APPLICATION_NAME, ROUTES } from "../../config/routes";
 import { navigationItems } from "../../config/navigationMain";
 import { findNavigationItem } from "../../components/globalFunctions/globalFunctions";
-import styles from "../PageStyles.module.scss";
 import { ComponentPays } from "../../components/ComponentPays/ComponentPays";
+import styles from "../PageStyles.module.scss";
 
 export default function PaysPage() {
   const { pathname } = useLocation();

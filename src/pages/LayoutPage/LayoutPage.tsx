@@ -13,7 +13,7 @@ import { ThemeSelector } from "../../components/ThemeSelector/ThemeSelector";
 import { NavigationTop } from "../../components/NavigationTop/NavigationTop";
 import { ButtonMobileMenu } from "../../components/ButtonMobileMenu/ButtonMobileMenu";
 import { NavigationSide } from "../../components/NavigationSide/NavigationSide";
-import { Advertisement } from "../../components/Advertisement/Advertisement";
+// import { Advertisement } from "../../components/Advertisement/Advertisement";
 import { Footer } from "../../components/Footer/Footer";
 import styles from "./LayoutPage.module.scss";
 
@@ -81,7 +81,7 @@ export function LayoutPage() {
             <Outlet />
           </Suspense>
         </main>
-        <Advertisement />
+        {/* <Advertisement /> */}
       </div>
       <Footer />
       <ButtonUp />

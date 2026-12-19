@@ -9,6 +9,7 @@ import {
   Users,
   CalendarRange,
   TrafficCone,
+  // FilePenLine,
 } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 import { ROUTES } from "./routes";
@@ -63,6 +64,22 @@ const homologationVehicleCategories: NavigationItem[] = [
   },
 ];
 
+// const applications: NavigationItem[] = [
+//   {
+//     label: "Wniosek o profesjonalną rejestrację pojazdu",
+//     fullLabel: "Wniosek o profesjonalną rejestrację pojazdu",
+//     to: ROUTES.professionalVehicleRegistration,
+//     icon: BadgeCheck,
+//     description: "Wypełnij wniosek o profesjonalną rejestrację pojazdu",
+//     image: {
+//       src: imagesPageCollection.homologation.vehicleCategories,
+//       alt: "",
+//       width: 600,
+//       height: 800,
+//     },
+//   },
+// ];
+
 const vehicleOwnersItems: NavigationItem[] = [
   {
     label: "Jak sprawdzić dokumenty?",
@@ -77,6 +94,20 @@ const vehicleOwnersItems: NavigationItem[] = [
       height: 800,
     },
   },
+  // {
+  //   label: "Wnioski",
+  //   fullLabel: "Wnioski",
+  //   to: ROUTES.applications,
+  //   icon: FilePenLine,
+  //   description: "Tutaj znajdziesz informacje jak wypełnić wnioski związane z rejestracją pojazdów.",
+  //   image: {
+  //     src: imagesPageCollection.vehicleOwners.pays,
+  //     alt: "",
+  //     width: 600,
+  //     height: 800,
+  //   },
+  //   children: applications,
+  // },
   {
     label: "Opłaty",
     fullLabel: "Opłaty",

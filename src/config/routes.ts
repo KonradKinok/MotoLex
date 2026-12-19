@@ -6,6 +6,8 @@ export const ROUTES = {
 
   vehicleOwners: "/dla-wlascicieli",
   documents: "/dla-wlascicieli/dokumenty",
+  applications: "/dla-wlascicieli/wnioski",
+  professionalVehicleRegistration: "/dla-wlascicieli/wnioski/profesjonalna-rejestracja-pojazdu",
   pays: "/dla-wlascicieli/oplaty",
 
   employees: "/dla-pracownikow",

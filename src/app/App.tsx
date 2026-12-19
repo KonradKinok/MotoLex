@@ -13,6 +13,13 @@ const VehicleOwnersPage = lazy(
 const DocumentsPage = lazy(
   () => import("../pages/DocumentsPage/DocumentsPage"),
 );
+const ApplicationsPage = lazy(
+  () => import("../pages/ApplicationsPage/ApplicationsPage"),
+);
+const ProfessionalVehicleRegistrationPage = lazy(
+  () =>
+    import("../pages/ProfessionalVehicleRegistrationPage/ProfessionalVehicleRegistrationPage"),
+);
 
 const PaysPage = lazy(() => import("../pages/PaysPage/PaysPage"));
 //EmployeePage
@@ -63,8 +70,16 @@ function App() {
         <Route path={ROUTES.vehicleOwners}>
           <Route index element={<VehicleOwnersPage />} />
           <Route path="dokumenty" element={<DocumentsPage />} />
+          <Route path={ROUTES.applications}>
+            <Route index element={<ApplicationsPage />} />
+            <Route
+              path="profesjonalna-rejestracja-pojazdu"
+              element={<ProfessionalVehicleRegistrationPage />}
+            />
+          </Route>
           <Route path="oplaty" element={<PaysPage />} />
         </Route>
+
         <Route path={ROUTES.employees}>
           <Route index element={<EmployeeZonePage />} />
           <Route path="przepisy-prawne" element={<LawsPage />} />
@@ -90,9 +105,7 @@ function App() {
             element={<DateRangeCalculatorPage />}
           />
         </Route>
-
         <Route path={ROUTES.privacyPolicy} element={<PrivacyPolicyPage />} />
-
         <Route path="*" element={<NotFoundPage />} />
       </Route>
     </Routes>
