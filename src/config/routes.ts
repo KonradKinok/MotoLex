@@ -14,7 +14,7 @@ export const ROUTES = {
   laws: "/dla-pracownikow/przepisy-prawne",
   homologation: "/dla-pracownikow/homologacja",
   vehicleCategories: "/dla-pracownikow/homologacja/kategorie-pojazdow",
-  legalRegulations: "/dla-pracownikow/homologacja/przepisy-prawne",
+  // legalRegulations: "/dla-pracownikow/homologacja/przepisy-prawne",
 
   calculator: "/kalkulator",
   penaltiesCalculator: "/kalkulator/kary",
