@@ -1,0 +1,38 @@
+.personForm {
+
+  .radioAndButtonsContainer {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .typeRadioContainer {
+    display: flex;
+    gap: 1rem;
+  }
+
+  .prevNextButtonsContainer {
+    display: flex;
+    gap: 0.5rem;
+  }
+
+  .cityPostalCodeContainer {
+    display: grid;
+    grid-template-columns: 2fr 3fr;
+    gap: 16px;
+  }
+
+  @media (max-width: 31rem) {
+    .radioAndButtonsContainer {
+      flex-direction: column-reverse;
+    }
+  }
+
+  @media (max-width: 36rem) {
+    .cityPostalCodeContainer {
+      grid-template-columns: 1fr;
+    }
+  }
+}

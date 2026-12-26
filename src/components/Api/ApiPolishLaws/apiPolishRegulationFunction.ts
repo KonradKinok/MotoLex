@@ -3,7 +3,7 @@ import { polishActApiUrls, queryParametersSearchTitle, typesLegalActs, type Lega
 import { isNumberString, isValidDateString } from "../../globalFunctions/globalFunctions";
 
 export const apiClientSejm = axios.create({
-  baseURL: "https://api.sejm.gov.pl/eli/",
+  baseURL: "/api/sejm/",
   timeout: 10_000,
   headers: {
     Accept: "application/json",

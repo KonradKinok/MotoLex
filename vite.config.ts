@@ -16,6 +16,7 @@ function generateNetlifyRedirects(): Plugin {
       const redirectsContent = [
         "https://pojazdlex.netlify.app/*  https://pojazdlex.pl/:splat  301!",
         "http://pojazdlex.netlify.app/*  https://pojazdlex.pl/:splat  301!",
+        "/api/sejm/*  https://api.sejm.gov.pl/eli/:splat  200",
         ...routeRules,
         "/*  /index.html  404",
         "",
@@ -79,4 +80,14 @@ export default defineConfig({
     generateNetlifyRedirects(),
     generateSitemap(),
   ],
+  server: {
+    proxy: {
+      "/api/sejm": {
+        target: "https://api.sejm.gov.pl",
+        changeOrigin: true,
+        rewrite: (path) =>
+          path.replace(/^\/api\/sejm/, "/eli"),
+      },
+    },
+  },
 });

@@ -3,7 +3,7 @@ import { isAxiosError } from "axios";
 import { type LegalActsTable, httpStatusCodes } from "../components/Api/ApiPolishLaws/apiPolishRegulationData";
 import { getDzUToTable } from "../components/Api/ApiPolishLaws/apiPolishRegulationFunction";
 import { useLocalStorage } from "./useLocalStorage";
-import { getCurrentTimeToString, getTodayToString } from "../components/globalFunctions/globalFunctions";
+import { displayErrorMessage, getCurrentTimeToString, getTodayToString } from "../components/globalFunctions/globalFunctions";
 
 type LegalActCache = {
   date: string;
@@ -83,6 +83,11 @@ export function useLegalActApiSearchContext(
             : "Nieznany błąd";
 
       setError(errorText);
+      displayErrorMessage(
+        "useLegalActApiSearchContext",
+        "getData",
+        `Nie udało się pobrać aktu ${idDzU}: ${errorText}`,
+      );
     } finally {
       inProgress.current = false;
       setLoading(false);
